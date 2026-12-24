@@ -167,9 +167,8 @@ We believe every student deserves access to quality education, regardless of the
 
 **Anjali Priya**
 
-B.Tech – Smart Manufacturing
-
-PDPM IIITDM Jabalpur
+B.Tech
+IIIT Jabalpur
 
 GitHub: [Anjali56780](https://github.com/Anjali56780)
 
