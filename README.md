@@ -177,3 +177,6 @@ GitHub: [Anjali56780](https://github.com/Anjali56780)
 If you find this project useful, consider giving the repository a star!
 
 **ShikshaSaathi – Making Learning Accessible to Everyone.**
+## Project Screenshot
+
+![ShikshaSaathi Dashboard](shiksha-saathi.png)
