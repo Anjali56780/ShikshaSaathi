@@ -177,14 +177,29 @@ GitHub: [Anjali56780](https://github.com/Anjali56780)
 If you find this project useful, consider giving the repository a star!
 
 **ShikshaSaathi – Making Learning Accessible to Everyone.**
-## Project Screenshot
+## 📸 Project Screenshots
 
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (1).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (2).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (3).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (4).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (5).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (6).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (7).png>)
-![ShikshaSaathi Dashboard](<shiksha-saathi.png (8).png>)
+### 1. Home Page
+![Home Page](<shiksha-saathi.png (1).png>)
+
+### 2. Upload and Personalise
+![Upload and Personalise](<shiksha-saathi.png (2).png>)
+
+### 3. Learning Dashboard
+![Learning Dashboard](<shiksha-saathi.png (3).png>)
+
+### 4. Achievements and Chapters
+![Achievements and Chapters](<shiksha-saathi.png (4).png>)
+
+### 5. Ask Your Doubts
+![Ask Your Doubts](<shiksha-saathi.png (5).png>)
+
+### 6. Chapter Quiz Result
+![Chapter Quiz Result](<shiksha-saathi.png (6).png>)
+
+### 7. AI Flashcards
+![AI Flashcards](<shiksha-saathi.png (7).png>)
+
+### 8. Feedback Form
+![Feedback Form](<shiksha-saathi.png (8).png>)
 
