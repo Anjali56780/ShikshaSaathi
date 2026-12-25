@@ -203,3 +203,11 @@ If you find this project useful, consider giving the repository a star!
 ### 8. Feedback Form
 ![Feedback Form](<shiksha-saathi.png (8).png>)
 
+## Live Demo
+
+Try ShikshaSaathi here:
+
+**[Launch ShikshaSaathi](https://shiksha-saathi-dlsv.onrender.com)**
+
+ShikshaSaathi is an AI-powered multilingual learning assistant that helps students understand study materials in their preferred language.
+
