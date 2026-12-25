@@ -179,4 +179,4 @@ If you find this project useful, consider giving the repository a star!
 **ShikshaSaathi – Making Learning Accessible to Everyone.**
 ## Project Screenshot
 
-![ShikshaSaathi Dashboard](shiksha-saathi.png)
+![ShikshaSaathi Dashboard](<shiksha-saathi.png (1).png>)
