@@ -198,7 +198,7 @@ If you find this project useful, consider giving the repository a star!
 ![Chapter Quiz Result](<shiksha-saathi.png (6).png>)
 
 ### 7. Chapter Summary
-![Chapter Summary](<shiksha-saathi.png (10).png>)
+![Chapter Summary](./shiksha-saathi.png%2810%29.png)
 
 ### 8. AI Flashcards
 ![AI Flashcards](<shiksha-saathi.png (7).png>)
