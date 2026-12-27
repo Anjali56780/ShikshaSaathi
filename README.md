@@ -197,10 +197,13 @@ If you find this project useful, consider giving the repository a star!
 ### 6. Chapter Quiz Result
 ![Chapter Quiz Result](<shiksha-saathi.png (6).png>)
 
-### 7. AI Flashcards
+### 7. Chapter Summary
+![Chapter Summary](<shiksha-saathi.png (10).png>)
+
+### 8. AI Flashcards
 ![AI Flashcards](<shiksha-saathi.png (7).png>)
 
-### 8. Feedback Form
+### 9. Feedback Form
 ![Feedback Form](<shiksha-saathi.png (8).png>)
 
 ## Live Demo
